@@ -1,0 +1,65 @@
+{
+ "session": "MONDAY (NOV 30, 2026)",
+ "settlement": 7344.73,
+ "anchor": 7297.49,
+ "vix": 23.58,
+ "vix_print_time": "08:15",
+ "em": 108.39694411210615,
+ "c13": 7405.886944112106,
+ "c14": 7351.688472056053,
+ "c15": 7297.49,
+ "c16": 7243.291527943947,
+ "c17": 7189.093055887894,
+ "put_node": 7245.0,
+ "call_node": 7350.0,
+ "put_fence": 7160.0,
+ "call_fence": 7435.0,
+ "session_low": 7304.94,
+ "session_low_time": "10:30",
+ "session_high": 7372.7,
+ "session_high_time": "15:50",
+ "range_pts": 67.76,
+ "range_em": 0.63,
+ "inside_1sigma": true,
+ "inside_half": true,
+ "walls_tested": false,
+ "wall_tested_side": "",
+ "half_shelves_held": false,
+ "king_node_touched": "call node 7350",
+ "stops_run": [
+  "pre-market high 7341.10 taken out (session high 7372.70 at 15:50)",
+  "pre-market low 7308.90 taken out (session low 7304.94 at 10:30)",
+  "prior session high 7304.10 taken out (session high 7372.70 at 15:50)"
+ ],
+ "nearest_miss": "the window high of 7350.29 held 1.40 pts below the +0.5 shelf 7351.69",
+ "score_line": "",
+ "provisional": false,
+ "last_print": null,
+ "last_print_time": "",
+ "settle_zone": "between C15 and C14",
+ "regime": 3,
+ "replay": null,
+ "also_checked": [
+  "Not eligible at VIX 23.58: Archetype 1 (needs VIX under 15).",
+  "Not eligible at VIX 23.58: Archetype 2 (needs VIX 18.5 or under).",
+  "Archetype 3 did not qualify: 10:00 broke short but the box was 24.01 pts wide (limit 21.68); 10:10 broke short but the box was 23.62 pts wide (limit 21.68); 10:45 broke long but the box was 28.26 pts wide (limit 21.68).",
+  "Archetype 4 did not qualify: no two consecutive closes beyond a 0.5 shelf between 09:50 and 11:05."
+ ],
+ "lesson": "The window high of 7350.29 held 1.40 pts below the +0.5 shelf 7351.69, and in a negative gamma (volatility expansion) inside the expected move, only an actual tag of the written level makes the setup live. Not trading was the trade.",
+ "proxies": [
+  {
+   "name": "SPY",
+   "settle": 733.52,
+   "band_lo": 717.5015319602043,
+   "band_hi": 739.1384680397958,
+   "em": 10.818468039795759
+  },
+  {
+   "name": "CAPITALCOM:SPX500 (08:20 price)",
+   "settle": 7352.9,
+   "band_lo": 7217.9676850368305,
+   "band_hi": 7435.63231496317,
+   "em": 108.83231496316944
+  }
+ ]
+}

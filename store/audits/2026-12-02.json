@@ -1,0 +1,64 @@
+{
+ "session": "WEDNESDAY (DEC 02, 2026)",
+ "settlement": null,
+ "anchor": 7404.2,
+ "vix": 19.33,
+ "vix_print_time": "08:15",
+ "em": 90.15913261981935,
+ "c13": 7494.359132619819,
+ "c14": 7449.27956630991,
+ "c15": 7404.2,
+ "c16": 7359.12043369009,
+ "c17": 7314.04086738018,
+ "put_node": 7360.0,
+ "call_node": 7450.0,
+ "put_fence": 7290.0,
+ "call_fence": 7515.0,
+ "session_low": 7381.75,
+ "session_low_time": "09:40",
+ "session_high": 7427.36,
+ "session_high_time": "09:55",
+ "range_pts": 45.61,
+ "range_em": 0.51,
+ "inside_1sigma": null,
+ "inside_half": null,
+ "walls_tested": false,
+ "wall_tested_side": "",
+ "half_shelves_held": true,
+ "king_node_touched": "neither node was traded through",
+ "stops_run": [
+  "prior session high 7417.36 taken out (session high 7427.36 at 09:55)",
+  "round hundred 7400 traded through"
+ ],
+ "nearest_miss": "the window high of 7427.36 held 21.92 pts below the +0.5 shelf 7449.28",
+ "score_line": "",
+ "provisional": true,
+ "last_print": 7402.51,
+ "last_print_time": "15:55",
+ "settle_zone": "",
+ "regime": 3,
+ "replay": null,
+ "also_checked": [
+  "Not eligible at VIX 19.33: Archetype 1 (needs VIX under 15).",
+  "Not eligible at VIX 19.33: Archetype 2 (needs VIX 18.5 or under).",
+  "Archetype 3 did not qualify: 09:50 broke long but the box was 37.90 pts wide (limit 18.03); 10:10 broke short but the box was 18.42 pts wide (limit 18.03); 10:15 broke short but the box was 22.33 pts wide (limit 18.03).",
+  "Archetype 4 did not qualify: no two consecutive closes beyond a 0.5 shelf between 09:50 and 11:05."
+ ],
+ "lesson": "The window high of 7427.36 held 21.92 pts below the +0.5 shelf 7449.28, and in a negative gamma (volatility expansion) inside the expected move, only an actual tag of the written level makes the setup live. Not trading was the trade.",
+ "proxies": [
+  {
+   "name": "SPY",
+   "settle": 736.121,
+   "band_lo": 730.0507688929691,
+   "band_hi": 748.0492311070308,
+   "em": 8.999231107030804
+  },
+  {
+   "name": "CAPITALCOM:SPX500 (08:20 price)",
+   "settle": 7412.0,
+   "band_lo": 7310.385921375304,
+   "band_hi": 7490.614078624696,
+   "em": 90.11407862469585
+  }
+ ]
+}

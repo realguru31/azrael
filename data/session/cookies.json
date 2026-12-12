@@ -1,10 +1,11 @@
 {
-  "minted_at": 1796970366,
-  "minted_at_iso": "2026-12-11 06:26:06 UTC",
+  "minted_at": 1797056614,
+  "minted_at_iso": "2026-12-12 06:23:34 UTC",
   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
   "cookies": {
-    "aws-waf-token": "347318fa-fd7a-4036-9269-bd40add741bb:EQoAbf6k445xOgAA:VTL03fULzHqsTn+Hlmg7e6tPRHrGVXOr1CzliQgtHlvb0yTR68PaZz2ib7em4vQge3VdU15Tv6eeb1BfKopSO1m+xvzq0vWWDAt/FsR4Nx2XjtiMxkmG54B1NiOdFgPfY5wKuoeebjD2srM00sedM/eEw7RZHozqiNFmrzS3T2ar6OY+mzdSA58/0fIwNiBpXOal8VjPaZUkeBLwG7QVtXVi5j7x2WKkbV605rNgEz+69KI63HNKxVewWTyLgDujyzYcz8PeAz5E5JXHiZifDrrg6EAz5GcfeyPFWfacLEgtD88/TIwkuxkSSfM5Yw1llaZd5m9PK1btTP/O7Kw=",
+    "aws-waf-token": "48ef2019-43e5-4e0f-a02f-4a2ffc766135:EQoAYNJzUKixXgAA:RXRQdJJ/bsPy20JPNEUIeqZuswVnkfnIHa5S6I43H9Otuz7YSYwuJ8+DzNckqq41whkPeexCcJNvH8zROCk0xy0b8kxiFbL2vau1P4pDUfVIk28ISk3/bfRHwjSvzMPNYIVmdb8YAuNDFGukXAZBBJyDlJr0OTPBBohxou+2Ta86sCoJAyRYidaVoux/WLbl3qoehexwaro8cjixky+alz8JYeDyWdPf3CnZSNMSHCsElTbg4JwHnKaE5DnnO7XmZpqWHQ6We+a+4kJREmEIqtXBcA6wZZcvGqpTNam7cONFZjMTITrhh1qaeERoL65qjrJFobE/MFI4BeqDN4A=",
     "bc_anon": "1",
-    "laravel_session": "eyJpdiI6Ikp6QkIvMThDTVJPTmVYRGIxbGl5SGc9PSIsInZhbHVlIjoiUHN6RHVTZmRVZ2U0OXBneXpCd1o4VTBQelhEcXNjMmhWdEs4bVdZdXptZkxPZ08rblc4VFk2NlhJd3k2b3paeWUyV0wyYm5GTmJ6d0NiUGNIQTV1bjltcnAzbEZxQmw1SThRcURYWWMzZDdMR0w4U0o3aldnQktwN3hnMTZUNHIiLCJtYWMiOiIwMDZjNTkxYTg5OGY0ZTBiNzQ2NmE4YTY0MDc3MmYyN2I3MjI1MjQyMjIwNWQ1ODc4MDI0YWM2ZTFmNzMzOTBmIiwidGFnIjoiIn0%3D"
+    "laravel_session": "eyJpdiI6IkRIaUJkdS9OUmEwTDdLY0Q4eEtLVkE9PSIsInZhbHVlIjoiYmZpRldodnIrejJyUE80NVpBeVIzTTR3Zld3Z2VjMktORnNhQ283aGt0MWc0UzIyRytkVGRxb2gvM25FYTNYTzFQZVBwOXZOQWc4UFhBekozQXlZRUxaellYSTVTOVZqdmt6ZlVobWdZU2RCS0hvYVdLMkc3UkVrakhqUVF0NjQiLCJtYWMiOiJkMDg0MDU1YTI2MTkzNDZhNmU1NWJhZWIxNWExOTJhNWIxNDIwNjlmMDU4MmM5ODVkYTE1ZTI1YThjYjkwYzYwIiwidGFnIjoiIn0%3D",
+    "bcFreeUserPageView": "0"
   }
 }
